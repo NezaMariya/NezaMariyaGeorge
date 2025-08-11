@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neza Mariya George — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Top Name & Tagline -->
+    <section class="intro fade-in">
+      <h1 class="name">Neza Mariya George</h1>
+      <p class="tagline">Friendly, reliable student looking for part-time work</p>
+    </section>
+
+    <!-- Profile & About Me -->
+    <section class="profile-about">
+      <!-- Left: Profile -->
+      <div class="profile-card card card-anim">
+        <img src="images/neza .jpeg" alt="Profile picture" class="profile-pic hover-zoom" id="openProfile" />
+        <div class="cta-row">
+          <a class="btn primary" href="assets/neza CV.pdf" download>Download CV</a>
+          <button class="btn" id="openContact">Contact</button>
+        </div>
+      </div>
+
+      <!-- Right: About Me -->
+      <div class="card card-anim about-card">
+        <h3 class="about-heading">Hi, I’m Neza</h3>
+        <p>
+          I’m a friendly and reliable student who loves meeting new people and learning new things. 
+          I’m looking for a part-time role where I can put my communication skills, teamwork, and positive energy to good use. 
+          I stay calm under pressure, enjoy helping others, and I’m always ready to take on a new challenge. 
+          Whether it’s working with a team or serving customers, I’ll bring a smile, hard work, and a willingness to learn every day.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="card card-anim">
+      <h3>Education</h3>
+      <p><strong>Maltings Academy</strong><br />
+      GCSEs (in progress) — Expected August 2025<br />
+      Subjects: Maths, History, Geography, Computer Science, English, Business.</p>
+    </section>
+
+    <!-- Extra Qualities -->
+    <section class="card card-anim">
+      <h3>Extra Qualities</h3>
+      <ul class="bullets">
+        <li>Enjoy helping others and creating a friendly environment</li>
+        <li>Calm and focused in fast-paced situations</li>
+        <li>Willing to take responsibility and learn new skills</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section class="card card-anim">
+      <h3>Skills</h3>
+      <ul class="skill-list">
+        <li>Strong communication & teamwork</li>
+        <li>Good time management & organisation</li>
+        <li>Punctual and dependable</li>
+        <li>Positive and respectful attitude</li>
+        <li>Quick learner; follows instructions carefully</li>
+        <li>Basic food safety awareness</li>
+      </ul>
+    </section>
+
+    <!-- References -->
+    <section class="card card-anim">
+      <h3>References</h3>
+      <p>Available upon request.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <small>Portfolio — Neza Mariya George • 2025</small>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div id="contactModal" class="modal">
+    <div class="modal-box">
+      <span class="close-btn" id="closeContact">&times;</span>
+      <h3>📞 Contact Information</h3>
+      <p><strong>Phone:</strong> <a href="tel:07469689581">07469 689581</a></p>
+      <p><strong>Email:</strong> <a href="mailto:nezamariyageorge@gmail.com">nezamariyageorge@gmail.com</a></p>
+      <p><strong>Address:</strong> 10 Joseph Court, CM1 3WQ, Chelmsford, Essex</p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/447469689581" target="_blank">Message me on WhatsApp</a></p>
+    </div>
+  </div>
+
+  <!-- Profile Image Modal -->
+  <div id="profileModal" class="modal">
+    <div class="modal-box img-box">
+      <span class="close-btn" id="closeProfile">&times;</span>
+      <img src="images/neza .jpeg" alt="Profile Large" class="profile-large">
+    </div>
+  </div>
+
+  <script>
+    const contactModal = document.getElementById("contactModal");
+    const profileModal = document.getElementById("profileModal");
+
+    document.getElementById("openContact").onclick = () => contactModal.style.display = "flex";
+    document.getElementById("closeContact").onclick = () => contactModal.style.display = "none";
+
+    document.getElementById("openProfile").onclick = () => profileModal.style.display = "flex";
+    document.getElementById("closeProfile").onclick = () => profileModal.style.display = "none";
+
+    window.onclick = (e) => {
+      if (e.target == contactModal) contactModal.style.display = "none";
+      if (e.target == profileModal) profileModal.style.display = "none";
+    };
+  </script>
+
+</body>
+</html>
